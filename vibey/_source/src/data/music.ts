@@ -5,8 +5,6 @@ import type { Track } from "../types";
 export interface Band {
   id: string;
   name: string;
-  /** which shelf of the record cabinet it sits on (filled in below) */
-  shelf?: string;
   note: string;
   /** Openverse search used to extend the band with live finds */
   query: string;
@@ -70,20 +68,6 @@ export const BANDS: Band[] = [
     query: "spooky halloween",
   },
 ];
-
-/** The bands, shelved the way a record shop would: so twenty-one of them are still easy to scan. */
-export const SHELVES: { name: string; bands: string[] }[] = [
-  { name: "Jazz", bands: ["kissa", "jazzcafe", "vintage"] },
-  { name: "Quest", bands: ["savepoint", "tavern", "overworld"] },
-  { name: "Keys and strings", bands: ["piano", "classical", "acoustic", "relaxing"] },
-  { name: "Beats", bands: ["lofi", "chillhop", "downtempo", "synthwave"] },
-  { name: "Stillness", bands: ["ambient", "space", "meditation", "nature", "sleep"] },
-  { name: "Seasons", bands: ["christmas", "halloween"] },
-];
-for (const s of SHELVES) for (const id of s.bands) {
-  const b = BANDS.find((x) => x.id === id);
-  if (b) b.shelf = s.name;
-}
 
 export const BAND_BY_ID = new Map(BANDS.map((b) => [b.id, b]));
 
