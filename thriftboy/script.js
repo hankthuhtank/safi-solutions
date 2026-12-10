@@ -29,9 +29,9 @@
       id: "varsity-98", no: "0001", name: "Varsity ’98", kind: "oneoff", cat: "outerwear", price: 240, img: "p-varsity",
       alt: "Faded red wool varsity jacket with cream leather sleeves and a chenille letter",
       era: "Late 90s", fabric: "Melton wool body, leather sleeves",
-      blurb: "Faded red wool, cream leather sleeves and a chenille letter that’s seen some things. Every snap still closes. Somebody earned this, then gave it away.",
-      find: "Pulled from a church rummage sale, folded under a stack of choir robes. There’s a name stitched inside the lining. We left it.",
-      cond: [8, "Light pilling on the chenille. Leather sleeves are soft with no cracking. Cuffs and waistband re-ribbed by us."],
+      blurb: "Faded red wool with cream leather sleeves and a chenille letter that has clearly been through a few seasons. Every snap still closes, and somebody earned this jacket before they gave it away.",
+      find: "We pulled it from a church rummage sale, where it was folded under a stack of choir robes. There’s a name stitched inside the lining and we left it there.",
+      cond: [8, "Light pilling on the chenille, soft leather sleeves with no cracking, and new rib knit at the cuffs and waistband."],
       stock: { L: 1 }, show: ["M", "L", "XL"],
       measure: { "Pit to pit": "25.5 in", Length: "27.5 in", Sleeve: "25 in" }, frames: [3],
     },
@@ -40,8 +40,8 @@
       alt: "Bleached denim trucker jacket covered in hand-painted black lettering",
       era: "90s jacket, reworked 2026", fabric: "13 oz cotton denim, bleached and hand-painted",
       blurb: "A 90s trucker we bleached out and covered in hand lettering, front to back. The paint is heat-set, so it won’t crack in the wash.",
-      find: "Came out of a bin sold by the pound. It was plain, a little stiff and perfect. Then we got to it.",
-      cond: [9, "Structurally clean. All buttons original. The paint is on purpose, splatter included."],
+      find: "It came out of a pay-by-the-pound bin plain and a little stiff, which made it the perfect thing to paint on.",
+      cond: [9, "Structurally clean with all the original buttons, and the paint splatter is on purpose."],
       stock: { M: 1 }, show: ["S", "M", "L"],
       measure: { "Pit to pit": "22.5 in", Length: "25 in", Sleeve: "24 in" }, frames: [],
     },
@@ -49,9 +49,9 @@
       id: "lumber-yard-flannel", no: "0003", name: "Lumber Yard Flannel", kind: "run", made: 30, cat: "tops", price: 78, img: "p-flannel",
       alt: "Model in a red and black buffalo check flannel shirt",
       era: "Re-cut from deadstock, 2026", fabric: "Brushed cotton flannel, deadstock bolt",
-      blurb: "Heavy buffalo check cut from a deadstock bolt. Boxy, a little longer in the back, sleeves made for rolling.",
-      find: "We bought the whole bolt off a fabric store that was closing for good. Thirty shirts came out of it. That’s all there will ever be.",
-      cond: [10, "New. Cut and sewn from vintage deadstock fabric."],
+      blurb: "Heavy buffalo check cut from a deadstock bolt, with a boxy body that runs a little longer in the back and sleeves meant to be rolled.",
+      find: "We bought the whole bolt from a fabric store that was closing for good, and it was enough for exactly thirty shirts.",
+      cond: [10, "New, cut and sewn from vintage deadstock fabric."],
       stock: { S: 2, M: 0, L: 5, XL: 3, XXL: 1 },
       chart: { "Pit to pit": ["22", "23.5", "25", "26.5", "28"], Length: ["29", "30", "31", "32", "33"] }, frames: [],
     },
@@ -59,9 +59,9 @@
       id: "washed-black-blank", no: "0004", name: "Washed Black Blank", kind: "house", cat: "tops", price: 48, img: "p-tee",
       alt: "Washed black heavyweight t-shirt on a wire hanger against a pale wall",
       era: "House blank", fabric: "7.5 oz heavyweight cotton, garment-dyed",
-      blurb: "The tee every thrift store is out of. Heavyweight cotton, garment-dyed to that three-summers-old black. Boxy cut, tight collar.",
-      find: "We kept coming home from the bins without a good blank tee, so we made one. It’s the only thing on the rack we’ll keep making.",
-      cond: [10, "New. Pre-washed, so it won’t shrink on you."],
+      blurb: "The plain heavyweight tee every thrift store seems to be out of, garment-dyed to the black a shirt turns after three summers, with a boxy cut and a tight collar.",
+      find: "We kept coming home from the bins without a good blank tee, so we made one and plan to keep making it.",
+      cond: [10, "New and pre-washed, so it won’t shrink on you."],
       stock: { S: 20, M: 20, L: 20, XL: 20, XXL: 12 },
       chart: { "Pit to pit": ["21.5", "23", "24.5", "26", "27.5"], Length: ["27", "28", "29", "30", "31"] }, frames: [],
     },
@@ -69,9 +69,9 @@
       id: "basement-hoodie", no: "0005", name: "Basement Hoodie", kind: "house", cat: "tops", price: 110, img: "p-hoodie",
       alt: "Model in a washed black hooded sweatshirt against a dark wall",
       era: "House blank", fabric: "14 oz loopback fleece, garment-dyed",
-      blurb: "Fourteen-ounce fleece, washed black, cut a little short at the waist so it sits right over wide pants. Double-layer hood. Nothing on the front, on purpose.",
-      find: "Patterned off a 90s hoodie we wore until the cuffs gave out. Same shape, better fleece.",
-      cond: [10, "New. Pre-washed and garment-dyed."],
+      blurb: "Fourteen-ounce washed black fleece, cut a little short at the waist so it sits right over wide pants, with a double-layer hood and a front left blank on purpose.",
+      find: "We patterned it off a 90s hoodie we wore until the cuffs gave out, kept the shape and upgraded the fleece.",
+      cond: [10, "New, pre-washed and garment-dyed."],
       stock: { S: 14, M: 18, L: 18, XL: 12, XXL: 6 },
       chart: { "Pit to pit": ["23", "24.5", "26", "27.5", "29"], Length: ["26", "27", "28", "29", "30"] }, frames: [4],
     },
@@ -79,9 +79,9 @@
       id: "carpenter-cargo", no: "0006", name: "Carpenter Cargo", kind: "run", made: 24, cat: "bottoms", price: 135, img: "p-cargo",
       alt: "Wide light-wash denim cargo jeans with paneled leg pockets",
       era: "Reworked from deadstock, 2026", fabric: "12 oz cotton denim",
-      blurb: "Wide, low and stacked at the ankle. Reworked from deadstock carpenter denim with paneled cargo pockets and a hammer loop nobody uses.",
-      find: "A pallet of deadstock carpenter jeans from a workwear supplier that shut down. Every pair re-cut and paneled by hand.",
-      cond: [10, "New old stock, reworked. Light fading is from the original wash."],
+      blurb: "Wide, low-slung carpenter pants that stack at the ankle, reworked from deadstock denim with paneled cargo pockets and a hammer loop nobody uses.",
+      find: "These started as a pallet of deadstock carpenter jeans from a workwear supplier that shut down, and every pair was re-cut and paneled by hand.",
+      cond: [10, "New old stock, reworked, with light fading left over from the original wash."],
       stock: { "30": 2, "32": 4, "34": 3, "36": 0 },
       chart: { Waist: ["30", "32", "34", "36"], Inseam: ["32", "32", "32", "32"], "Leg opening": ["11", "11.5", "12", "12.5"] }, frames: [],
     },
@@ -89,9 +89,9 @@
       id: "glovebox-cap", no: "0007", name: "Glovebox Cap", kind: "run", made: 50, cat: "headwear", price: 42, img: "p-cap",
       alt: "Faded red six-panel cap hanging inside a vintage car",
       era: "Made 2026", fabric: "Washed cotton canvas, brass slide buckle",
-      blurb: "Six-panel, unstructured and sun-faded red, like it rode on a dashboard for a decade. Brass slide buckle in the back.",
-      find: "Cut from washed canvas and faded in the sun on purpose. No two fade quite the same.",
-      cond: [10, "New. Sun-faded by hand, so color varies cap to cap."],
+      blurb: "An unstructured six-panel cap, sun-faded red like it rode on a dashboard for a decade, with a brass slide buckle in the back.",
+      find: "Cut from washed canvas and left out in the sun on purpose, so every cap fades a little differently.",
+      cond: [10, "New and faded by hand, so the color varies from cap to cap."],
       stock: { OS: 23 },
       measure: { Size: "One size", Brim: "2.75 in", Back: "Adjustable strap" }, frames: [],
     },
@@ -99,9 +99,9 @@
       id: "patchwork-cord", no: "0008", name: "Patchwork Cord", kind: "oneoff", cat: "outerwear", price: 210, img: "p-cord",
       alt: "Brown corduroy jacket patched with paisley bandana cloth",
       era: "Early 2000s jacket, reworked 2026", fabric: "Cotton corduroy, bandana patchwork",
-      blurb: "Brown wide-wale corduroy, patched with cut-up bandanas at the elbows, chest and under the collar. Every patch stitched by hand.",
-      find: "The elbows were gone when we found it. We fixed them with bandanas out of the same bin.",
-      cond: [8, "Corduroy faded evenly. Patches cover the old wear. Zipper replaced."],
+      blurb: "Brown wide-wale corduroy patched with cut-up bandanas at the elbows, chest and under the collar, with every patch stitched by hand.",
+      find: "The elbows were gone when we found it, so we fixed them with bandanas out of the same bin.",
+      cond: [8, "Even fading on the corduroy, patches over the old wear and a replacement zipper."],
       stock: { L: 1 }, show: ["M", "L", "XL"],
       measure: { "Pit to pit": "24 in", Length: "26.5 in", Sleeve: "25 in" }, frames: [],
     },
@@ -109,9 +109,9 @@
       id: "yard-coat", no: "0009", name: "Yard Coat", kind: "run", made: 40, cat: "outerwear", price: 165, img: "p-yard",
       alt: "Model in a tobacco brown duck canvas work coat",
       era: "Reworked 2026", fabric: "12 oz duck canvas, blanket lining",
-      blurb: "Duck canvas work coat re-dyed tobacco brown, with a blanket lining that’s warmer than it looks. Breaks in like a baseball glove.",
-      find: "A stack of beat-up work coats, stripped, re-dyed and rebuilt as one run of forty.",
-      cond: [9, "Reworked. Each coat keeps its own wear at the cuffs."],
+      blurb: "A duck canvas work coat re-dyed tobacco brown, with a blanket lining that’s warmer than it looks and canvas that breaks in like a baseball glove.",
+      find: "We started with a stack of beat-up work coats, stripped and re-dyed them, then rebuilt them as one run of forty.",
+      cond: [9, "Reworked, and each coat keeps its own wear at the cuffs."],
       stock: { M: 3, L: 6, XL: 2 },
       chart: { "Pit to pit": ["24", "25.5", "27"], Length: ["28", "29", "30"] }, frames: [],
     },
@@ -119,9 +119,9 @@
       id: "grandpa-knit", no: "0010", name: "Grandpa Knit", kind: "oneoff", cat: "tops", price: 95, img: "p-knit",
       alt: "Model in a faded red and black patterned jacquard knit",
       era: "Mid 90s", fabric: "Acrylic and wool jacquard knit",
-      blurb: "Loud mid-90s jacquard in faded red and black. The kind of pattern you find once and then start seeing everywhere.",
-      find: "Estate sale, upstairs closet, hanging between a bowling shirt and a tuxedo. We didn’t take the tuxedo.",
-      cond: [9, "No holes, no pulls. Slight fading at the shoulders from a sunny closet."],
+      blurb: "A loud mid-90s jacquard in faded red and black, the kind of pattern you find once and then start noticing everywhere.",
+      find: "It was hanging in an upstairs closet at an estate sale, between a bowling shirt and a tuxedo, and we left the tuxedo.",
+      cond: [9, "No holes or pulls, with slight fading at the shoulders from a sunny closet."],
       stock: { M: 1 }, show: ["S", "M", "L"],
       measure: { "Pit to pit": "22 in", Length: "27 in", Sleeve: "24 in" }, frames: [],
     },
@@ -129,9 +129,9 @@
       id: "night-shift-puffer", no: "0011", name: "Night Shift Puffer", kind: "oneoff", cat: "outerwear", price: 150, img: "p-puffer",
       alt: "Matte black hooded puffer jacket on a wire hanger",
       era: "Early 2000s", fabric: "Nylon shell, synthetic fill",
-      blurb: "Matte black puffer with a hood big enough to hide in. Chunky zipper, deep pockets, zero logos.",
-      find: "Last rack, half-off day, ten minutes before close. Washed twice and re-lofted.",
-      cond: [8, "Shell is clean with a light scuff at the left cuff. Fill re-lofted."],
+      blurb: "A matte black puffer with a hood big enough to hide in, a chunky zipper, deep pockets and no logos anywhere.",
+      find: "We found it on the last rack on half-off day, ten minutes before close, then washed it twice and re-lofted the fill.",
+      cond: [8, "Clean shell with a light scuff at the left cuff, and the fill has been re-lofted."],
       stock: { XL: 1 }, show: ["L", "XL", "XXL"],
       measure: { "Pit to pit": "27 in", Length: "29 in", Sleeve: "26 in" }, frames: [],
     },
@@ -139,9 +139,9 @@
       id: "corner-store-leather", no: "0012", name: "Corner Store Leather", kind: "oneoff", cat: "outerwear", price: 260, img: "p-leather",
       alt: "Black and white portrait of a man in a black leather jacket with his arms crossed",
       era: "Late 90s", fabric: "Cowhide leather, quilted lining",
-      blurb: "Black cowhide that someone else already broke in, which is the whole point. Clean collar, heavy zippers, quilted lining.",
-      find: "It was hanging on the wall behind the register of a small-town thrift store. Took three visits to talk them into selling it.",
-      cond: [8, "Soft creasing at the elbows. Lining re-stitched. Conditioned before it hit the rack."],
+      blurb: "Black cowhide that someone else already broke in, with a clean collar, heavy zippers and a quilted lining.",
+      find: "It was hanging on the wall behind the register of a small-town thrift store, and it took three visits to talk them into selling it.",
+      cond: [8, "Soft creasing at the elbows, a re-stitched lining and a fresh coat of conditioner before it hit the rack."],
       stock: { L: 1 }, show: ["M", "L", "XL"],
       measure: { "Pit to pit": "24.5 in", Length: "26 in", Sleeve: "25.5 in" }, frames: [],
     },
@@ -162,11 +162,11 @@
     { img: "lb-01", pos: "38% 40%", alt: "Black and white photo of a skater riding a wall beside an old building", cap: "Wallride on the side of the old bank." },
     { img: "lb-02", pos: "50% 45%", alt: "Man in a cap and black jacket sitting on a graffiti-covered ledge at a skate park", cap: "Lunch break at the park." },
     { img: "lb-03", pos: "50% 30%", alt: "Man in a red and cream varsity jacket and cream cargo pants on a city sidewalk", cap: "The Varsity ’98, out of the choir robe pile and onto the street.", mark: "circle", note: "cover?" },
-    { img: "lb-04", pos: "50% 35%", alt: "Black and white portrait of a man in a black hoodie leaning on a metal door", cap: "Basement Hoodie, basement door.", mark: "circle" },
+    { img: "lb-04", pos: "50% 35%", alt: "Black and white portrait of a man in a black hoodie leaning on a metal door", cap: "The Basement Hoodie by an actual basement door.", mark: "circle" },
     { img: "lb-05", pos: "50% 40%", alt: "Woman in a red and white windbreaker and cuffed jeans walking down stone steps", cap: "Stairs behind the flea market." },
-    { img: "lb-06", pos: "62% 50%", alt: "Group of friends standing on a rooftop ledge against the sky", cap: "Roof. Nobody’s supposed to be up here.", mark: "x" },
+    { img: "lb-06", pos: "62% 50%", alt: "Group of friends standing on a rooftop ledge against the sky", cap: "Nobody’s supposed to be up on this roof.", mark: "x" },
     { img: "lb-07", pos: "50% 50%", alt: "Sneakers and a skateboard on worn pavement", cap: "Deck check." },
-    { img: "lb-08", pos: "50% 45%", alt: "Man in a gray denim jacket leaning by a carved wooden door", cap: "Pink door, gray denim." },
+    { img: "lb-08", pos: "50% 45%", alt: "Man in a gray denim jacket leaning by a carved wooden door", cap: "Gray denim against the pink door." },
     { img: "lb-09", pos: "50% 30%", alt: "Man in a two-tone jacket and patchwork pants against a weathered wall", cap: "Patchwork everything.", mark: "circle" },
     { img: "lb-10", pos: "50% 30%", alt: "Black and white photo of a young woman in a college hoodie on a busy street", cap: "College hoodie, not our college." },
     { img: "lb-11", pos: "50% 40%", alt: "Skater mid-ollie in front of a concrete wall", cap: "Ollie over the drain." },
@@ -250,7 +250,7 @@
     const key = lineKey(id, size);
     const line = bag.find((l) => l.key === key);
     if (line) {
-      if (p.kind === "oneoff") { toast("Already in your bag. There’s only one."); openBag(); return false; }
+      if (p.kind === "oneoff") { toast("That one’s already in your bag, and there’s only one of it."); openBag(); return false; }
       if (line.qty >= maxQty(p, size)) { toast(`That’s every ${size} we’ve got.`); return false; }
       line.qty++;
     } else {
@@ -577,10 +577,10 @@
         return;
       }
       if (e.target.closest("[data-checkout]")) {
-        if (!isLive) { toast(`Doors open 12.31. Bag’s saved till then.`); return; }
+        if (!isLive) { toast(`Checkout opens 12.31 at 8pm, and your bag stays saved until then.`); return; }
         const r = $(".receipt", bagEl);
         r.classList.add("is-paid");
-        $("[data-checkout-note]").innerHTML = "<b>Preview build.</b> No card was charged and nothing ships.<br>Real checkout plugs in here.";
+        $("[data-checkout-note]").innerHTML = "This is a preview build, so no card was charged and nothing will ship.<br>Real checkout plugs in here.";
       }
     });
     syncBag();
@@ -649,9 +649,9 @@
     $("[data-pv-blurb]").textContent = p.blurb;
     const st = $("[data-pv-stamp]");
     st.className = `pv__stamp pv__stamp--${p.kind}`;
-    st.innerHTML = p.kind === "oneoff" ? "1 of 1<small>No two the same</small>" : p.kind === "run" ? `${left(p)} left<small>of ${p.made} made</small>` : "House<small>Always on the rack</small>";
+    st.innerHTML = p.kind === "oneoff" ? "1 of 1<small>The only one</small>" : p.kind === "run" ? `${left(p)} left<small>of ${p.made} made</small>` : "House<small>Always on the rack</small>";
     $("[data-pv-sizenote]").textContent = p.kind === "oneoff" ? "(it only comes in one)" : shownSizes(p).some((s) => !inStock(p, s)) ? "(crossed out means gone)" : "";
-    $("[data-pv-stock]").innerHTML = p.kind === "oneoff" ? "<b>Only one.</b> Once it’s gone, it’s gone." : p.kind === "run" ? `<b>${left(p)} of ${p.made} left</b> across all sizes. No restocks.` : "<b>House blank.</b> In stock in every size.";
+    $("[data-pv-stock]").innerHTML = p.kind === "oneoff" ? "<b>This is the only one</b> we have." : p.kind === "run" ? `<b>${left(p)} of ${p.made} left</b> across all sizes, and this run won’t be remade.` : "<b>House blank</b>, in stock in every size.";
 
     const sizes = shownSizes(p);
     let table;
@@ -663,13 +663,13 @@
     }
     const tally = Array.from({ length: 10 }, (_, k) => `<i class="${k < p.cond[0] ? "on" : ""}"></i>`).join("");
     const care = p.kind === "house"
-      ? "Cold wash inside out, hang dry. It’s garment-dyed, so it keeps fading in the best way."
-      : "Cold wash inside out, hang dry. It’s lasted this long, help it out.";
+      ? "Wash it cold and inside out, then hang it to dry. It’s garment-dyed, so it will keep fading slowly the more you wear it."
+      : "Wash it cold and inside out, then hang it to dry so it lasts another twenty years.";
     $("[data-pv-details]").innerHTML = `
       <details open><summary>The find</summary><div class="d__body"><p>${esc(p.find)}</p></div></details>
       <details><summary>Condition ${p.cond[0]}/10</summary><div class="d__body"><div class="tally" aria-hidden="true">${tally}</div><p>${esc(p.cond[1])}</p></div></details>
-      <details><summary>Measurements</summary><div class="d__body">${table}${p.kind === "oneoff" ? "<p style=\"margin-top:10px;font-size:14px\">Measured flat, by hand. Size on the tag is a suggestion; vintage fits how it fits.</p>" : ""}</div></details>
-      <details><summary>Care, shipping, returns</summary><div class="d__body"><p>${care}</p><p style="margin-top:8px">Ships in 2 to 4 days. One of ones are final sale. Numbered and house pieces can come back unworn within 14 days.</p></div></details>`;
+      <details><summary>Measurements</summary><div class="d__body">${table}${p.kind === "oneoff" ? "<p style=\"margin-top:10px;font-size:14px\">We measured this flat by hand, and the size on the tag is only a rough guide because vintage sizing has drifted a lot since the 90s.</p>" : ""}</div></details>
+      <details><summary>Care, shipping, returns</summary><div class="d__body"><p>${care}</p><p style="margin-top:8px">Orders ship in 2 to 4 days. One of ones are final sale, while numbered and house pieces can come back unworn within 14 days.</p></div></details>`;
     const seen = $("[data-pv-seen]");
     if (p.frames.length) {
       seen.hidden = false;
@@ -828,7 +828,7 @@
       e.preventDefault();
       const email = form.email.value.trim();
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
-        err.textContent = "That email doesn’t look right. Try again.";
+        err.textContent = "That email doesn’t look right, so check it and try again.";
         form.email.focus();
         return;
       }
@@ -849,7 +849,7 @@
       if (ms <= 0 || isLive) {
         if (!isLive) { isLive = true; renderCheckout(); }
         ann.classList.add("is-live");
-        $("[data-cd-label]").textContent = "Drop 001 is live. When it’s gone, it’s gone.";
+        $("[data-cd-label]").textContent = "Drop 001 is live now";
         return false;
       }
       const s = Math.floor(ms / 1000);
@@ -871,23 +871,6 @@
     }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
     els.forEach((e) => io.observe(e));
   }
-  // "New attitude." wears in as you scroll, like a tee through the wash
-  function initWear() {
-    const el = $("[data-wear]");
-    if (!el || reduceMotion) return;
-    let ticking = false;
-    const steps = [[0.12, null], [0.4, "20"], [0.7, "50"], [Infinity, "100"]];
-    const run = () => {
-      ticking = false;
-      // starts clean, wears in as it rises past the middle of the screen
-      const top = el.getBoundingClientRect().top;
-      const p = (innerHeight * 0.5 - top) / (innerHeight * 0.45);
-      const g = steps.find(([t]) => p < t)[1];
-      if (g) el.dataset.grade = g; else delete el.dataset.grade;
-    };
-    addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(run); } }, { passive: true });
-    run();
-  }
 
   /* ---------- Boot ---------- */
   $$("[data-barcode]").forEach(drawBarcode);
@@ -899,6 +882,5 @@
   initSignup();
   initCountdown();
   initReveal();
-  initWear();
   (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => document.body.classList.add("is-ready"));
 })();
