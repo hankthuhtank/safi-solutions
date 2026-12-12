@@ -1589,11 +1589,6 @@ a:hover > .arrow.back {
   font-family: "Syne", "DM Sans", sans-serif;
   letter-spacing: -0.045em;
 }
-.shelf.w-brandur h2 {
-  font-family: "Unbounded", "DM Sans", sans-serif;
-  letter-spacing: -0.055em;
-  font-size: 38px;
-}
 .shelf.w-doqdesk h2 {
   font-family: "Azeret Mono", "IBM Plex Mono", monospace;
   letter-spacing: -0.06em;
@@ -1602,14 +1597,6 @@ a:hover > .arrow.back {
 .shelf.w-fileshift h2 {
   font-family: "Syne", "DM Sans", sans-serif;
   letter-spacing: -0.045em;
-}
-.shelf.w-inkform h2 {
-  font-family: "Fraunces", Georgia, serif;
-}
-.shelf.w-shiftcraft h2 {
-  font-family: "Azeret Mono", "IBM Plex Mono", monospace;
-  font-size: 38px;
-  letter-spacing: -0.06em;
 }
 .note-bar {
   display: flex;
@@ -2430,7 +2417,6 @@ a:hover > .arrow.back {
   .shelf h2 {
     font-size: 34px;
   }
-  .shelf.w-brandur h2,
   .shelf.w-doqdesk h2 {
     font-size: 30px;
   }

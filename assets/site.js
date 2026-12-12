@@ -12,18 +12,13 @@
     const h = decodeURIComponent(location.hash.slice(1));
     const projects = [
       "trippr",
-      "playbook",
       "motoratlas",
-      "voltvisual",
       "tradeschool",
       "overtone",
       "thebench",
       "houseedge",
       "thewell",
       "vellum",
-      "cardesk",
-      "movedesk",
-      "moneywise",
       "groundwork",
     ];
     let to = null;
@@ -32,7 +27,6 @@
     else if (h === "work") to = "/projects/";
     else if (h === "markets" || h === "tradingdesk") to = "/tradingdesk/";
     else if (projects.includes(h)) to = "/projects/#" + h;
-    else if (h === "sportsatlas") to = "/projects/#playbook";
     else if (["websites", "services", "packages", "elizabeth", "baker"].includes(h))
       to = "/websites/" + (["elizabeth", "baker"].includes(h) ? "#" + h : "");
     else if (h === "safistudios" || h.startsWith("studio-")) to = "/studio/";
@@ -206,7 +200,7 @@
       document.title = p.name + " | Safi Solutions";
       current = p;
     };
-    const ALIAS = { sportsatlas: "playbook" }; // Playbook was called Sports Atlas for its first day online
+    const ALIAS = {};
     const route = () => {
       const h = decodeURIComponent(location.hash.slice(1));
       if (ALIAS[h]) {

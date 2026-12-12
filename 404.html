@@ -8,10 +8,6 @@
       (function () {
         try {
           var p = location.pathname;
-          if (/^\/sportsatlas(\/|$)/.test(p)) {
-            location.replace("/playbook" + p.slice(12) + location.search + location.hash);
-            return;
-          }
           if (p.indexOf("/thewell/") === 0 && p !== "/thewell/") {
             sessionStorage.setItem("thewell:path", p + location.search + location.hash);
             location.replace("/thewell/");

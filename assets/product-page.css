@@ -422,11 +422,6 @@ dialog::backdrop {
   font-weight: 700;
   letter-spacing: -0.025em;
 }
-.product-brandur h1 {
-  font-family: "Unbounded", "DM Sans", sans-serif;
-  font-weight: 600;
-  letter-spacing: -0.055em;
-}
 .product-doqdesk h1 {
   font-family: "Azeret Mono", "IBM Plex Mono", monospace;
   font-weight: 700;
@@ -497,14 +492,4 @@ dialog::backdrop {
   font-family: "Syne", "DM Sans", sans-serif;
   font-weight: 700;
   letter-spacing: -0.045em;
-}
-.product-inkform h1 {
-  font-family: "Fraunces", Georgia, serif;
-  font-weight: 700;
-  letter-spacing: -0.03em;
-}
-.product-shiftcraft h1 {
-  font-family: "Azeret Mono", "IBM Plex Mono", monospace;
-  font-weight: 700;
-  letter-spacing: -0.06em;
 }
