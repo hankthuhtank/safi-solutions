@@ -3,7 +3,7 @@
   const DATA = JSON.parse(document.getElementById('guide-data').textContent);
   const FFR = JSON.parse(document.getElementById('resonance-data').textContent);
   const BASE = document.documentElement.dataset.base;
-  const ART = new URL('../ffr/art/', BASE).href;
+  const ART = new URL('art/', BASE).href;
   const KEY = 'ffg-progress-v1';
   const $ = selector => document.querySelector(selector);
   const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
@@ -182,7 +182,7 @@
   }
   function closeModal(){$('#detail-modal')?.remove();modalReturn?.focus();}
   function resonance() {
-    const html=FFR.split('__RESONANCE_BASE__').join(new URL('../ffr/',BASE).href);
+    const html=FFR.split('__RESONANCE_BASE__').join(new URL('./',BASE).href).split('../ffr/').join(new URL('./',BASE).href);
     resonanceUrl=URL.createObjectURL(new Blob([html],{type:'text/html'}));
     const shell=document.createElement('div');shell.className='ffr-view';shell.id='ffr-view';
     const frame=document.createElement('iframe');frame.src=resonanceUrl;frame.title='Final Fantasy Resonance field guide';frame.id='resonance-frame';

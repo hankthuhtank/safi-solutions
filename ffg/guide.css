@@ -1,8 +1,8 @@
-@font-face{font-family:Marcellus;src:url(../ffr/fonts/Marcellus-400-normal.woff2) format('woff2');font-display:swap}
-@font-face{font-family:Title;src:url(../ffr/fonts/Marcellus_SC-400-normal.woff2) format('woff2');font-display:swap}
-@font-face{font-family:Barlow;src:url(../ffr/fonts/Barlow_Semi_Condensed-400-normal.woff2) format('woff2');font-display:swap}
-@font-face{font-family:Barlow;src:url(../ffr/fonts/Barlow_Semi_Condensed-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
-@font-face{font-family:Dot;src:url(../ffr/fonts/DotGothic16-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Marcellus;src:url(./fonts/Marcellus-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Title;src:url(./fonts/Marcellus_SC-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Barlow;src:url(./fonts/Barlow_Semi_Condensed-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Barlow;src:url(./fonts/Barlow_Semi_Condensed-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Dot;src:url(./fonts/DotGothic16-400-normal.woff2) format('woff2');font-display:swap}
 :root{--bg:#05080f;--panel:#0c1422;--deep:#070d17;--accent:#83d8f1;--gold:#d5b575;--text:#e4e9f1;--soft:#b8c5d8;--muted:#8c9bb2;--line:#29394f;--wash:#183047;--size:17px;color-scheme:dark;font-size:var(--size)}
 body{isolation:isolate}
 .motion-off *,.motion-off *:before,.motion-off *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}

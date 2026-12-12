@@ -44,7 +44,7 @@ form.addEventListener('submit', async event => {
     }
     const stream = new Blob([compressed]).stream().pipeThrough(new DecompressionStream('gzip'));
     const base = new URL('./', location.href).href;
-    const html = (await new Response(stream).text()).split('__BASE__').join(base);
+    const html = (await new Response(stream).text()).split('__BASE__').join(base).split(base + '../ffr/').join(base).split('../ffr/').join(base);
     input.value = '';
     objectUrl = URL.createObjectURL(new Blob([html], { type: 'text/html' }));
     frame = document.createElement('iframe');
